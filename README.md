@@ -17,7 +17,7 @@ The framework evaluates four architecturally distinct unsupervised anomaly detec
 | :--- | :--- |
 | **Replication Code (Google Colab)** | [Open New Colab Notebook](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing) |
 | **Anonymized Dataset (`CSV`)** | [Download from Google Drive](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing) |
-| **Prior Dataset Repository** | [saiful-cse/isp-user-behavior-anomaly-dataset](https://github.com/saiful-cse/isp-user-behavior-anomaly-dataset) |
+
 
 ---
 
