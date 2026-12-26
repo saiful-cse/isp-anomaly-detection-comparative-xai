@@ -1,6 +1,6 @@
 # Comparative Unsupervised Anomaly Detection & Explainable AI (XAI) for Operational ISP Networks
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](এখানে-নতুন-কোলাব-লিংক-বসান)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1wPfX0KzZdsFS5KWlWPK-kGevvfEpqbLP?usp=sharing)
 [![Dataset](https://img.shields.io/badge/Dataset-Google%20Drive-blue)](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing)
 [![License: Research Only](https://img.shields.io/badge/License-Academic%20%26%20Research%20Only-green)](#license--ethics)
 
@@ -15,7 +15,7 @@ The framework evaluates four architecturally distinct unsupervised anomaly detec
 
 | Resource | Access Link |
 | :--- | :--- |
-| **Replication Code (Google Colab)** | [Open New Colab Notebook](এখানে-নতুন-কোলাব-লিংক-বসান) |
+| **Replication Code (Google Colab)** | [Open New Colab Notebook](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing) |
 | **Anonymized Dataset (`CSV`)** | [Download from Google Drive](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing) |
 | **Prior Dataset Repository** | [saiful-cse/isp-user-behavior-anomaly-dataset](https://github.com/saiful-cse/isp-user-behavior-anomaly-dataset) |
 
@@ -48,13 +48,12 @@ The experiments utilize the anonymized operational ISP event log (`user_logs_ano
 - **Fields:** `timestamp`, `user_id` (hashed/encoded), `protocol`, `src_port`, `dst_port`, `length`
 - **Privacy Preservation:** All IP addresses, packet payloads, ISP identifiers, and personally identifiable information (PII) are strictly excluded. Original timestamps are retained without alteration.
 
-*(For full anonymization documentation, please refer to the [original dataset repository](https://github.com/saiful-cse/isp-user-behavior-anomaly-dataset).)*
 
 ---
 
 ## 🚀 How to Reproduce
 
-1. Click the **[Open In Colab](এখানে-নতুন-কোলাব-লিংক-বসান)** button above to launch the notebook.
+1. Click the **[Open In Colab](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing)** button above to launch the notebook.
 2. Download `user_logs_anonymized_546278_row.csv` from the [Google Drive link](https://drive.google.com/file/d/1kiHEJ6hzMuoa48y3BS45Y1-N1-T_SkX9/view?usp=sharing) (or mount it from your Google Drive).
 3. Run all cells sequentially to reproduce preprocessing, model comparison, confusion matrices, and SHAP/LIME visualizations.
 
